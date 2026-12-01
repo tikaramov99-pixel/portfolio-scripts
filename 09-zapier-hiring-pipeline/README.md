@@ -1,5 +1,7 @@
 # 9. A hiring pipeline: from the shortlist to the decision, with Zapier and ClickUp (November 2026)
 
+<img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/0c86b422-eb1d-49d5-b743-c456e47f1393" />
+
 **The task.** At the law firm I also ran the first stages of hiring for the litigation practice: the job board, the test assignment, the answers, the recruiter's decision and the letters after it. Nothing connected these steps. The statuses lived in my memory and in flags in Outlook, I changed them by hand on the job board after reading the firm's mail, which the job board did not see, and every answer went to the recruiter as a forwarded letter with a changed subject and the resume attached by hand. Most candidates sent the answer right at the 96-hour deadline or a little late, about 1 in 10 sent extra files (the resume twice, a portfolio, versions in 2 languages), and about 1 in 3 forgot the resume when they were asked for it.
 
 **What I built.** The same process, rebuilt in English for a fictional US firm, Hollis Grant LLP, as 1 system: the job board stays only for what cannot be automated (downloading resumes, a message in its chat), the candidate base and all the correspondence live in ClickUp and 4 Zaps, and the recruiter sees the whole base in ClickUp and decides by 1 word in a reply.
