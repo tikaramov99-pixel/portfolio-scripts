@@ -2,6 +2,8 @@
 
 **The task.** My own job search: several dozen open applications at a time, kept in 1 Notion tracker, and the replies arriving in 1 Gmail mailbox, mixed with job alerts and other automatic letters. Each reply means a different next step: a rejection closes a line, a next step needs an answer the same day, a confirmation changes nothing but a date. And the most frequent outcome is no reply at all, which also needs a rule, or the tracker fills with lines which wait for nothing: an application without a reply in 10 days goes to "Silence".
 
+<img width="1917" height="777" alt="Screenshot 2026-12-01 164211" src="https://github.com/user-attachments/assets/9c47acea-5e20-4088-be0d-8aeb7db8cb1d" />
+
 **What I built.** 2 Zaps, both built by hand in the Zapier editor on 10 November 2026 and running on the real pipeline since then, plus a check by Claude on top of them:
 
 1. **Replies sorted into Notion.** Gmail, a filter, a formatter and 3 paths: each reply becomes a record of its type in a Notion inbox, and the next-step letters also get a label in Gmail.
