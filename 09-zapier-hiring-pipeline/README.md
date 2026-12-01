@@ -6,8 +6,14 @@
 
 **What I built.** The same process, rebuilt in English for a fictional US firm, Hollis Grant LLP, as 1 system: the job board stays only for what cannot be automated (downloading resumes, a message in its chat), the candidate base and all the correspondence live in ClickUp and 4 Zaps, and the recruiter sees the whole base in ClickUp and decides by 1 word in a reply.
 
+<img width="1917" height="777" alt="image" src="https://github.com/user-attachments/assets/bb1e3712-f624-48c1-9643-1f030cdd3a1d" />
+
 1. **The shortlist becomes a card and a test assignment.** The recruiter's only action is to save a resume from the job board into a Google Drive folder. A card appears in ClickUp, the candidate gets the assignment with a deadline in New York time, and the resume travels on to the recruiter later, so the candidate is never asked for it.
 2. **The answer goes to the recruiter.** The candidate's reply is matched to the card by a tag in the subject, sorted by its attachments, and sent on to the recruiter with the answer, the resume and a link to the card.
+
+<img width="1917" height="873" alt="image" src="https://github.com/user-attachments/assets/b171a216-787b-4651-8e78-7f34f447d58d" />
+
+
 3. **1 word decides.** The recruiter replies "invite", "decline" or "hold", typos allowed. The card moves, and the candidate gets the right letter.
 4. **A report every Monday.** What waits for the recruiter, who has gone silent after the reminder, which questions wait for an answer, whom to contact through the job board.
 
