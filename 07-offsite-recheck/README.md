@@ -17,27 +17,8 @@
 `python offsite_check.py <folder>` runs it on any folder with the same files; `python make_sample.py` makes the sample again.
 
 What appears in the window on the sample:
+<img width="1917" height="1017" alt="Screenshot 2026-12-07 175552" src="https://github.com/user-attachments/assets/6a1128c3-2b36-4e8b-975a-0eb04f2c9495" />
 
-```
-OFFSITE CHECK  Tbilisi 18.03-21.03.2027  (today 14.03.2027)
-Table errors: 41 differences in 21 participants
-Indicator                      Assistants table                ->  Tickets + notices
-Arrival transfers              5 (3 taxi, 1 minibus, 1 bus)    ->  7 (5 taxi, 1 minibus, 1 bus)
-Departure transfers            3 (1 taxi, 1 minibus, 1 bus)    ->  3 (1 taxi, 1 minibus, 1 bus)
-Mtskheta dinner, people        26                              ->  26
-Museum, people / vehicle       23 / bus                        ->  24 / bus
-Lunch compensation             26 / GEL 1170                   ->  8 / GEL 360
-Hotel: room-to-room transfers  2                               ->  2
-Hotel: additions               1                               ->  1
-Hotel: cancellations           0 (fits free limit 3)           ->  0 (fits free limit 3)
-SPECIAL CASES (6)
-- P15 BOGDANOV [assistant B]: route Krasnodar > Sochi > Yerevan > Tbilisi > Moscow incl. train
-- P18 SMIRNOVA [assistant B]: ticket name SMIRNOVA/MARIIA != passport
-- P22 ROMANOVA [assistant B]: ticket reissued 05.03.2027: out NR 218 23:30
-- P27 ILYIN [assistant C]: no ticket; planned UNCONFIRMED as NR 215 20:50 / NR 218 23:30
-- Carrier: NR 211 18.03 now 10:20-14:35 (18 pax, not in table)
-- Carrier: NR 216 21.03 now 11:10-13:30 (15 pax, not in table)
-```
 
 (Shortened: each case also has its next action, and the 2 schedule changes list the passengers by the assistant who has to tell them.) The lunch line is the one a manager reads first: the table would have budgeted GEL 1,170 for 26 people, because nobody had entered the moved flight, which now lands after 14:00.
 
