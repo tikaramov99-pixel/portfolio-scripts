@@ -36,6 +36,8 @@
 | --- | --- |
 | ![Control before](images/control-before.png) | ![Control after](images/control-after.png) |
 
+Since 14 December 2026 the Control sheet opens with 5 key indicators for the whole offsite (workstreams closed, leadership approvals left, budget committed, budget lines over approved, workstreams on time). The 2 lines in the table above are 2 of the 13 checks under them, and the screenshots were taken before that block was added.
+
 ## Run log
 
 2 runs on 30 October 2026, each on a fresh copy of the workbook, with Claude connected to Google Sheets and me as the coordinator.

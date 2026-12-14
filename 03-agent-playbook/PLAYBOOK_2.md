@@ -65,7 +65,7 @@ Draft, complete and with nothing left open:
 Show them numbered, each in its own block. YES = all of them, exactly as shown, are ready for the coordinator and the assistants to send. NO = name the numbers to change and what to change; nothing is approved until then. After the approval, record on the slot's note that the messages were approved and when.
 
 **8. Check the result and report.**
-On Control, the indicators "Flight changes not yet carried into transfers" and "Transfers outside their time buffer or over capacity" should now be 0 for this leg. Report in this order:
+On Control, the checks "Flight changes not yet carried into transfers" and "Transfers outside their time buffer or over capacity" should now be 0 for this leg. Report in this order:
 1. What was found (step 1).
 2. What was approved and written, cell by cell, before and after (step 4).
 3. Knock-on effects and who owns each (step 5).
